@@ -1,3 +1,7 @@
+## 0.5.2
+
+- Built on AlprKit 0.5.2.
+
 ## 0.5.1
 
 - Built on AlprKit 0.5.1.
