@@ -1,3 +1,9 @@
+## 0.5.3
+
+- Android: builds in Capacitor 9 projects.
+- iOS: the Swift package accepts Capacitor 9.
+- Built on AlprKit 0.5.3.
+
 ## 0.5.2
 
 - Built on AlprKit 0.5.2.
