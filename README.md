@@ -30,7 +30,7 @@ npm install capacitor-alpr
 npx cap sync
 ```
 
-Requires Capacitor 8, iOS 15.1 and Android 7.0 (API 24).
+Requires Capacitor 8 or 9, iOS 15.1 and Android 7.0 (API 24).
 
 **iOS:** add `NSCameraUsageDescription` to `ios/App/App/Info.plist`.
 
